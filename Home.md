@@ -1,1 +1,1 @@
-This program uses Java and Apache Poi libraries to read and process confidential participant data for a research laboratory at Rush University, Chicago, IL.
+This program uses Java and Apache Poi libraries to read and process confidential participant data for a research laboratory at Rush University, Chicago, IL. This program is being turned into a standalone app and currently only processes the data. 
